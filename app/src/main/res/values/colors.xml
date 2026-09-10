@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tons principais de verde -->
+    <color name="dirty_pink">#D86587</color> <!-- Secundário escuro -->
+    <color name="purple2">#6C5394</color> <!-- Secundário escuro -->
+    <color name="petrol_blue">#254770</color> <!-- Primário no dark mode -->
+    <color name="yellow">#E5E294</color> <!-- Primário no light mode -->
+
+    <!-- Cor de erro padrão -->
+    <color name="red_error">#F44336</color>
+
+    <!-- Cores básicas -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="dark_gray">#121212</color> <!-- Fundo de cards/dialogs no modo escuro -->
+</resources>
